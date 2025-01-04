@@ -6,6 +6,21 @@
 | diṭṭhadhamma | in this life | in diesem Leben |
 | diṭṭheva dhamme | in this very life | in eben diesem Leben |
 
+# Gewissen
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| hiri | conscience | Gewissen |
+| otappa | prudence | Besonnenheit |
+
+# Lernen
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| [s,d]uggah | | (auswendig) lernen |
+| dhār, dhāt | | behalten, im Gedächtnis haben |
+| pariy | | einprägen |
+
 # Negativität und Ablehnung
 
 | PLI | EN | DE |
@@ -28,6 +43,15 @@
 | assāda | gratification, satisfaction | Befriedigung |
 | attha, atthāya | | Segen, segensreich |
 | anatthāya | | Unheil, unheilvoll |
+
+# Regierung und Verwaltung usw.
+
+| parināyaka | commander | Befehlshaber |
+| amacca | minister | Minister |
+| mahāmatta | chief minister | Oberminister |
+| pārisajja | councillor | Rat |
+| kosārakkha | keeper of the treasury | Vermögensverwalter |
+| gemakamāmatta | finance minister | Schatzmeister |
 
 # Schüler
 
@@ -63,3 +87,20 @@
 | dosā | hostility | Feindseligkeit |
 | bhayā | cowardice | Feigheit |
 | mohā | stupidity | Dummheit |
+
+# Wetter
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| devo vassati | the heavens rain | die Himmel regnen |
+| devo pavassati | the heavens rain forth | die Himmel regnen herab |
+| sarada | autumn | Herbstzeit |
+| nabha | firmament (typically accusative, the sun rises "to the f.") | Himmelszelt |
+| vehāsa | (moving) in the air | in der Luft |
+| ākāsa | space, atmosphere | Raum, Luftraum |
+| gagana | welkin | Himmelsgewölbe |
+| antalikkha | midair | mitten in der Luft |
+| dhārā | showers | Schauer |
+| gaḷagaḷāyati | pouring | prasseln |
+| valāhaka | | Wolkengötter |
+
