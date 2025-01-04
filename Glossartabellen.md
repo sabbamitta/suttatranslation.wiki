@@ -29,3 +29,18 @@
 | saddhivihārika | protégé | Schützling |
 | sissa | acolyte | Adept (?) |
 | sāvaka | disciple | Schüler |
+
+# Ursache und Bedingung
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| hetu | | Grund |
+| samudaya | | Ursprung (entspringen, hervorbringen, erzeugt werden) |
+| paccaya | | Anlass, Bedingung |
+| nidāna | | Quelle, Kausalprinzip |
+| paṭicca | | abhängig, in Abhängigkeit von, Ausgangspunkt, weshalb / deshalb |
+| ṭhāna(so) | | |
+| sambhava | | Herkunft, Zustandekommen |
+| pabhava | | Herkunft, Ursprung |
+| aggañña | | Beginn, uranfänglich |
+| uppāda | | Erscheinen, Entstehen |
