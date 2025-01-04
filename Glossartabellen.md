@@ -44,3 +44,12 @@
 | pabhava | | Herkunft, Ursprung |
 | aggañña | | Beginn, uranfänglich |
 | uppāda | | Erscheinen, Entstehen |
+
+# Vier voreingenommene Einstellungen
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| chandā | favoritism | Begünstigung |
+| dosā | hostility | Feindseligkeit |
+| bhayā | cowardice | Feigheit |
+| mohā | stupidity | Dummheit |
