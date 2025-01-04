@@ -46,6 +46,8 @@
 
 # Regierung und Verwaltung usw.
 
+| PLI | EN | DE |
+| :---- | :---- | :---- |
 | parināyaka | commander | Befehlshaber |
 | amacca | minister | Minister |
 | mahāmatta | chief minister | Oberminister |
