@@ -6,6 +6,16 @@
 | diṭṭhadhamma | in this life | in diesem Leben |
 | diṭṭheva dhamme | in this very life | in eben diesem Leben |
 
+# Negativität und Ablehnung
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| paṭigha | repulsion | Abwehr |
+| pāṭikulyata | revulsion | Abscheu |
+| aniṭṭha | unlikable, dislike | unerwünscht |
+| akanta | undesirable, loathing | unwillkommen |
+| amanāpa | disagreeable, dislike | unlieb, unbeliebt |
+
 # Nutzen und Schaden
 
 | PLI | EN | DE |
