@@ -13,13 +13,13 @@ Dies ist eine Übersicht zur Korrektur der Nummerierung in Hellmuth Heckers Übe
 | SN35.146 | 146-148 | 147-149 | Jetzige Seite 145-->146 |
 | SN35.147 | 146-148 | 147-149 | Änderung der Nummerierung 146-148 zu 147-149 |
 | SN35.148 | 146-148 | 147-149 | Änderung der Nummerierung 146-148 zu 147-149 |
-| SN35.149 | 150 |  | Kopie der Seite 146-148 mit geänderter Nummerierung |
-| SN35.150 | 151 |  | Umbenennung |
-| SN35.151 | 152 | SN35.151 | Umbenennung |
-| SN35.152 | 153| SN35.152 | Umbenennung |
-| SN35.153 | 154 | SN35.153 | Umbenennung |
-| SN35.154 | 155 | SN35.154 | Umbenennung |
-| SN35.155 | 155-156 | SN35.155 | |
+| SN35.149 | 149 | 150 | Kopie der Seite 146-148 mit geänderter Nummerierung |
+| SN35.150 | 150 | 151 | Umbenennung |
+| SN35.151 | 151 | 152 | Umbenennung |
+| SN35.152 | 152| 153 | Umbenennung |
+| SN35.153 | 153 | 154 | Umbenennung |
+| SN35.154 | 154 | 155 | Umbenennung |
+| SN35.155 | 155-156 | 156-157 | |
 | SN35.156 | | | |
 | SN35.157 | | | |
 | SN35.158 | | | |
