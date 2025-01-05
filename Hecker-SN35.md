@@ -4,11 +4,11 @@ Dies ist eine Übersicht zur Korrektur der Nummerierung in Hellmuth Heckers Übe
 | :---- | :---- | :---- | :---- |
 | SN35.1 … SN35.138 | SN35.1 … SN35.138 | SN35.1 … SN35.138 | :heavy_check_mark: |
 | SN35.139 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
-| SN35.140 | "SN35.139-144" | | |
-| SN35.141 | "SN35.139-144" | | |
-| SN35.142 | "SN35.139-144" | | |
-| SN35.143 | "SN35.139-144" | | |
-| SN35.144 | "SN35.139-144" | | |
+| SN35.140 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
+| SN35.141 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
+| SN35.142 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
+| SN35.143 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
+| SN35.144 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
 | SN35.145 | SN35.146 | neue Seite SN35.145 | Kopie der Seite 139-144 mit geänderter Nummerierung |
 | SN35.146 | SN35.146-148 | SN35.146 | Umbenennung der Seite 145 |
 | SN35.147 | SN35.146-148 | SN35.147-149 | Änderung der Nummerierung 146-148 zu 147-149 |
