@@ -30,9 +30,9 @@
 
 | PLI | EN | DE |
 | :---- | :---- | :---- |
-| [s,d]uggah | | (auswendig) lernen |
-| dhār, dhāt | | behalten, im Gedächtnis haben |
-| pariy | | einprägen |
+| [s,d]uggah… | | (auswendig) lernen |
+| dhār…, dhāt… | | behalten, im Gedächtnis haben |
+| pariy… | | einprägen |
 
 # Negativität und Ablehnung
 
