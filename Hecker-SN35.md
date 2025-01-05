@@ -1,6 +1,6 @@
 Dies ist eine Übersicht zur Korrektur der Nummerierung in Hellmuth Heckers Übersetzung dieses Samyutta.
 
-| SC-Nr. | Hecker Inhalt | Hecker Ziel | Besonderheiten |
+| SC-Nr. | Hecker Inhalt Ist | Hecker Inhalt Soll | Besonderheiten |
 | :---- | :---- | :---- | :---- |
 | SN35.1-SN35.138 | SN35.1-SN35.138 | | |
 | SN35.139 … 144 | SN35.139-144 | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
