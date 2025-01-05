@@ -1,25 +1,25 @@
 Dies ist eine Übersicht zur Korrektur der Nummerierung in Hellmuth Heckers Übersetzung dieses Samyutta.
 
-| SC-Nr. | Hecker Inhalt Ist | Hecker Inhalt Soll | Besonderheiten |
+| SC-Nr. | Hecker Nr. | Entspricht Inhalt | Besonderheiten |
 | :---- | :---- | :---- | :---- |
-| SN35.1 … SN35.138 | SN35.1 … SN35.138 | SN35.1 … SN35.138 | :heavy_check_mark: |
-| SN35.139 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
-| SN35.140 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
-| SN35.141 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
-| SN35.142 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
-| SN35.143 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
-| SN35.144 | "SN35.139-144" | | Änderung der internen Nummerierung von 139-144 zu 139-145 |
-| SN35.145 | SN35.146 | neue Seite SN35.145 | Kopie der Seite 139-144 mit geänderter Nummerierung |
-| SN35.146 | SN35.146-148 | SN35.146 | Umbenennung der Seite 145 |
-| SN35.147 | SN35.146-148 | SN35.147-149 | Änderung der Nummerierung 146-148 zu 147-149 |
-| SN35.148 | SN35.146-148 | SN35.147-149 | Änderung der Nummerierung 146-148 zu 147-149 |
-| SN35.149 | SN35.150 | SN35.147-149 | Kopie der Seite 146-148 mit geänderter Nummerierung |
-| SN35.150 | SN35.151 | SN35.150 | Umbenennung |
-| SN35.151 | SN35.152 | SN35.151 | Umbenennung |
-| SN35.152 | SN35.153| SN35.152 | Umbenennung |
-| SN35.153 | SN35.154 | SN35.153 | Umbenennung |
-| SN35.154 | SN35.155 | SN35.154 | Umbenennung |
-| SN35.155 | "SN35.155-156" | SN35.155 | |
+| SN35.1 … SN35.138 | 1 … SN35.138 | 1 … SN35.138 | :heavy_check_mark: |
+| SN35.139 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 |
+| SN35.140 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 |
+| SN35.141 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 |
+| SN35.142 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 |
+| SN35.143 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 |
+| SN35.144 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 |
+| SN35.145 | 145 | 146 | neue Seite SN35.145, Kopie der Seite 139-144 mit geänderter Nummerierung |
+| SN35.146 | 146-148 | 147-149 | Jetzige Seite 145-->146 |
+| SN35.147 | 146-148 | 147-149 | Änderung der Nummerierung 146-148 zu 147-149 |
+| SN35.148 | 146-148 | 147-149 | Änderung der Nummerierung 146-148 zu 147-149 |
+| SN35.149 | 150 |  | Kopie der Seite 146-148 mit geänderter Nummerierung |
+| SN35.150 | 151 |  | Umbenennung |
+| SN35.151 | 152 | SN35.151 | Umbenennung |
+| SN35.152 | 153| SN35.152 | Umbenennung |
+| SN35.153 | 154 | SN35.153 | Umbenennung |
+| SN35.154 | 155 | SN35.154 | Umbenennung |
+| SN35.155 | 155-156 | SN35.155 | |
 | SN35.156 | | | |
 | SN35.157 | | | |
 | SN35.158 | | | |
