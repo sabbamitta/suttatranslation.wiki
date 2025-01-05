@@ -24,7 +24,7 @@
 | gocara bei Almosen | resort | nachsuchen, sammeln |
 | gocara im neg. Sinn | inappropriate neighborhood, not suitable resort | unpassend, unangemessen |
 | -dheyya | dominion | Macht(bereich) |
-| vijitāvī | dominion | Oberherrschaft |
+| vijita | dominion | Oberherrschaft |
 
 # Lernen
 
