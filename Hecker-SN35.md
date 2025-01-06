@@ -2,7 +2,7 @@ Dies ist eine Übersicht zur Korrektur der Nummerierung in Hellmuth Heckers Übe
 
 | SC-Nr. | Hecker Nr. | Entspricht Inhalt | Vorgehen | Erledigt |
 | :---- | :---- | :---- | :---- | :---- |
-| SN35.1 … SN35.138 | 1 … SN35.138 | 1 … SN35.138 | | keine Änderung nötig | :heavy_check_mark: |
+| SN35.1 … SN35.138 | 1 … SN35.138 | 1 … SN35.138 | keine Änderung nötig | :heavy_check_mark: |
 | SN35.139 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 |
 | SN35.140 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 |
 | SN35.141 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 |
