@@ -116,6 +116,7 @@
 | aneḷamūga | | gescheit |
 | dabba | | tüchtig |
 | sakka, sakkoti | | sorgfältig; fähig |
+| viññussa | sensible | vernünftig |
 
 
 # Wetter
