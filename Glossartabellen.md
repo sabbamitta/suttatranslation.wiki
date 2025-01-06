@@ -103,6 +103,21 @@
 | bhayā | cowardice | Feigheit |
 | mohā | stupidity | Dummheit |
 
+# Weise
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| medha | | verständig |
+| sumedha | | verständig |
+| pandita | | klug |
+| vicakh… | | klar sehend |
+| nipuna | | subtil; scharfsinnig |
+| paññava | | weise |
+| aneḷamūga | | gescheit |
+| dabba | | tüchtig |
+| sakka, sakkoti | | sorgfältig; fähig |
+
+
 # Wetter
 
 | PLI | EN | DE |
