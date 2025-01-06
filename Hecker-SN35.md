@@ -2,14 +2,14 @@ Dies ist eine Übersicht zur Korrektur der Nummerierung in Hellmuth Heckers Übe
 
 | SC-Nr. | Hecker Nr. | Entspricht Inhalt | Vorgehen | Erledigt |
 | :---- | :---- | :---- | :---- | :---- |
-| SN35.1 … SN35.138 | 1 … SN35.138 | 1 … SN35.138 | keine Änderung nötig | [ ] |
-| SN35.139 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | [ ] |
-| SN35.140 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | [ ] |
-| SN35.141 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | [ ] |
-| SN35.142 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | [ ] |
-| SN35.143 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | [ ] |
-| SN35.144 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | [ ] |
-| SN35.145 | 145 | 146 | neue Seite SN35.145, Kopie der Seite 139-144 mit geänderter Nummerierung | [ ] |
+| SN35.1 … SN35.138 | 1 … SN35.138 | 1 … SN35.138 | keine Änderung nötig | :heavy_check_mark: |
+| SN35.139 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | :heavy_check_mark: |
+| SN35.140 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | :heavy_check_mark: |
+| SN35.141 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | :heavy_check_mark: |
+| SN35.142 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | :heavy_check_mark: |
+| SN35.143 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | :heavy_check_mark: |
+| SN35.144 | 139-144 | 139-145 | Änderung der internen Nummerierung von 139-144 zu 139-145 | :heavy_check_mark: |
+| SN35.145 | 145 | 146 | neue Seite SN35.145, Kopie der Seite 139-144 mit geänderter Nummerierung | |
 | SN35.146 | 146-148 | 147-149 | Jetzige Seite 145-->146 | [ ] |
 | SN35.147 | 146-148 | 147-149 | Änderung der Nummerierung 1, 46-148 zu 147-149 | [ ] |
 | SN35.148 | 146-148 | 147-149 | Änderung der Nummerierung 146-148 zu 147-149 | [ ] |
@@ -44,22 +44,22 @@ Dies ist eine Übersicht zur Korrektur der Nummerierung in Hellmuth Heckers Übe
 | SN35.187 | 187 | 228 | | |
 | SN35.188 | 188 | 229 | | |
 | SN35.189-191 | 189, 190, 191 | 230, 231, 232 | | |
-| SN35.192-194 | 192, 193, 194 | | | |
-| SN35.195-197 | | | | |
-| SN35.198-200 | | | | |
-| SN35.201-203| | | | |
-| SN35.204 | | | | |
-| SN35.205 | | | | |
-| SN35.206 | | | | |
-| SN35.207-209 | | | | |
-| SN35.210-212 | | | | |
-| SN35.213-215 | | | | |
-| SN35.216-218 | | | | |
-| SN35.219 221 | | | | |
-| SN35.222 | | | | |
-| SN35.223 | | | | |
-| SN35.224 | | | | |
-| SN35.225 | | | | |
+| SN35.192-194 | 192, 193, 194 | 233, 234, 235 | | |
+| SN35.195-197 | 195–196, 197 | 236, 237, 238 | | |
+| SN35.198-200 | 198, 199, 200 | 239, 240, 241 | | |
+| SN35.201-203| 201, 202, 203 | 242, 243, 244 | | |
+| SN35.204 | 204 | 245 | | |
+| SN35.205 | 205 | 246 | | |
+| SN35.206 | 206 | 247 | | |
+| SN35.207-209 | 207 | 248 | | |
+| SN35.210-212 | -- | | | |
+| SN35.213-215 | -- | | | |
+| SN35.216-218 | -- | | | |
+| SN35.219 221 | -- | | | |
+| SN35.222 | -- | | | |
+| SN35.223 | -- | | | |
+| SN35.224 | -- | | | |
+| SN35.225 | -- | | | |
 | SN35.226 | | | | |
 | SN35.227 | | | | |
 | SN35.228 | | | | |
