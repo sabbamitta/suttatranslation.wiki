@@ -21,7 +21,7 @@
 | dabei: visaya | domain | Hoheitsgebiet |
 | gocara allg. | range where possible | Revier |
 | gocara bei Viehhaltung | pasture | Weide(grund) |
-| gocara bei Almosen | resort | nachsuchen, sammeln |
+| gocara bei Almosen | resort | nachsuchen |
 | gocara im neg. Sinn | inappropriate neighborhood, not suitable resort | unpassend, unangemessen |
 | -dheyya | dominion | Macht(bereich) |
 | vijita | dominion | Oberherrschaft |
