@@ -26,6 +26,26 @@
 | -dheyya | dominion | Macht(bereich) |
 | vijita | dominion | Oberherrschaft |
 
+# Gold 
+Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-canon/35381](https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-canon/35381)
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| hirañña | gold coin | Goldmünze |
+| suvaṇṇa | golden (Adj.); gold (Metall) | ungemünztes Gold; Gold (Metall); golden (Adj.) |
+| jātarūpa | native gold; gold | Rohgold; Gold |
+| jātarūparajata | gold and currency | Gold und Zahlungsmittel |
+| siṅgīsuvaṇṇa | mountain gold | Berggold |
+| siṅgīnikkha | mountain of gold | Berg aus Gold |
+| jambonada | Black Plum River gold | Gold vom Rosenapfelfluss |
+| kañcana | lustrous gold | schimmerndes Gold |
+| tapanīya | glittering gold | glitzerndes Gold |
+| hāṭaka | coruscant gold | funkelndes Gold |
+| kanaka | honey-yellow gold | honiggelbes Gold |
+| harita | sun gold | Sonnengold |
+| hema | snow gold | Schneegold |
+| satthuvaṇṇa | the color of the Teacher | |
+
 # Lernen
 
 | PLI | EN | DE |
