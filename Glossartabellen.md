@@ -2,6 +2,24 @@
 
 | PLI | EN | DE |
 | :---- | :---- | :---- |
+| āditta / ādippati | burn | brennen |
+| sampajjalita | blaze | lodern |
+| sajotibhūta | glow | flammen |
+| jhāyamāna / jhāyati | blaze | brennen |
+| d(ḍ)ayhamāna / d(ḍ)ayhati | burn | lodern |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 | | | |
 
 # Dieses Leben
