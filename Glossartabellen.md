@@ -5,8 +5,8 @@
 | āditta / ādippati | burn | brennen |
 | sampajjalita | blaze | lodern |
 | sajotibhūta | glow | flammen |
-| jhāyamāna / jhāyati | blaze | brennen |
-| d(ḍ)ayhamāna / d(ḍ)ayhati | burn | lodern |
+| jhāyamāna / jhāyati | blaze | lodern |
+| d(ḍ)ayhamāna / d(ḍ)ayhati | burn | brennen |
 | | | |
 | | | |
 | | | |
