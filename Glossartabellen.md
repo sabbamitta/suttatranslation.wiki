@@ -7,7 +7,7 @@
 | sajotibhūta | glow | flammen |
 | jhāyamāna / jhāyati | blaze; burn; meditate | lodern; brennen; meditieren |
 | d(ḍ)ayhamāna / d(ḍ)ayhati | burn | brennen |
-| | | |
+| tapati | blaze | strahlen, lodern, glühen, scheinen |
 | | | |
 | | | |
 | | | |
