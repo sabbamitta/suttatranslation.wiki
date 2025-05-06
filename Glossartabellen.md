@@ -112,6 +112,23 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | kosārakkha | keeper of the treasury | Vermögensverwalter |
 | gemakamāmatta | finance minister | Schatzmeister |
 
+# Schlangen
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| alagadda | cobra | Kobra |
+| nāga | cobra | Kobra |
+| pannaga | adder | Otter |
+| sappinī/sippinī (Fluss) | Serpentine river | Schlangenfluss |
+| sappa | serpent; snake | Schlange |
+| uraga | serpent | Schlange |
+| sarīsapa | serpent; snake | Schlange |
+| ahi | snake | Schlange |
+| amatamada | snake | Schlange |
+| bhujaṅgama | snake; serpent | Schlange |
+| āsī | snake | Schlange |
+| āsīvisa | viper | Giftschlange |
+
 # Schüler
 
 | PLI | EN | DE |
