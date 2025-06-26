@@ -140,6 +140,19 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | sissa | acolyte | Adept (?) |
 | sāvaka | disciple | Schüler |
 
+# Träge usw.
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| kusīta | lazy | träge |
+| kosajja | lazy(ness) | Trägheit |
+| alasa | lazy | faul |
+| olīnavuttika | lazy | behäbig |
+| mandavant | lazy | behäbig |
+| middha | lazy | dumpf, benommen |
+| tandi | lazy | lustlos |
+| asuñña | lazy | untätig |
+
 # Ursache und Bedingung
 
 | PLI | EN | DE |
