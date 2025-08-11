@@ -169,6 +169,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | uppāda | | Erscheinen, Entstehen |
 | ārammaṇa | supported by | getragen von |
 | patiṭṭha | grounded on/in | gegründet auf |
+| nissāya | depending on | abhängig von |
 
 # Vier voreingenommene Einstellungen
 
