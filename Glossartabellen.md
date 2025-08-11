@@ -167,6 +167,8 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | pabhava | | Herkunft, Ursprung |
 | aggañña | | Beginn, uranfänglich |
 | uppāda | | Erscheinen, Entstehen |
+| ārammaṇa | supported by | getragen von |
+| patiṭṭha | grounded on/in | gegründet auf |
 
 # Vier voreingenommene Einstellungen
 
