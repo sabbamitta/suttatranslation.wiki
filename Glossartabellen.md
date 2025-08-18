@@ -70,6 +70,19 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | hema | snow gold | Schneegold |
 | satthuvaṇṇa | the color of the Teacher | |
 
+# Klein
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| aṇu | tiny | winzig |
+| appa | tiny; trifling | winzig; einfach |
+| appaka | little bit | kleines bisschen |
+| appamattaka | tiny; trivial | winzig; belanglos |
+| oramattaka | trifling | unerheblich |
+| appesakkha | insignificant | unbedeutend |
+| paritta | little bit; little; few | bisschen; klein; wenig(e) |
+| thoka | little bit | klein wenig |
+| khuddānukhuddaka | lesser and minor | kleinere und unwichtige (Schulungsregeln) |
+
 # Lernen
 
 | PLI | EN | DE |
