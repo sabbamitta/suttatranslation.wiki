@@ -70,7 +70,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | hema | snow gold | Schneegold |
 | satthuvaṇṇa | the color of the Teacher | |
 
-# Klein
+# Klein usw.
 | PLI | EN | DE |
 | :---- | :---- | :---- |
 | aṇu | tiny | winzig |
