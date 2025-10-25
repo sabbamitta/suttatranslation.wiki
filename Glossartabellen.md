@@ -30,6 +30,25 @@
 | diṭṭhadhamma | in this life | in diesem Leben |
 | diṭṭheva dhamme | in this very life | in eben diesem Leben |
 
+# Erzeugen usw.
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| pahoti | produce | erzeugen |
+| uppādeti | produce | hervorbringen? |
+| sambhavati | produce | entstehen (lassen)?; hervortreten lassen?; zeugen |
+| sambhūta | produced | geschaffen |
+| pātukaroti | produce | erzeugen? |
+| samudāgata | produce | hervorgehen? |
+| janeti | produce |  |
+| abhisaṅkaroti | produce |  |
+| samudayasañjāti | produce | erwirtschaften? |
+| nibbatti | produce |  |
+| udraya | Produce |  |
+| pasavi, pasuta | produced |  |
+| upeti | produce |  |
+| pasavati | produce |  |
+| maya | produced |  |
+
 # Gewissen
 
 | PLI | EN | DE |
