@@ -34,20 +34,21 @@
 | PLI | EN | DE |
 | :---- | :---- | :---- |
 | pahoti | produce | erzeugen |
-| uppādeti | produce | hervorbringen? |
-| sambhavati | produce | entstehen (lassen)?; hervortreten lassen?; zeugen |
+| uppādeti | produce | hervorbringen |
+| sambhavati | produce | schaffen; zeugen |
 | sambhūta | produced | geschaffen |
-| pātukaroti | produce | erzeugen? |
-| samudāgata | produce | hervorgehen? |
-| janeti | produce |  |
-| abhisaṅkaroti | produce |  |
-| samudayasañjāti | produce | erwirtschaften? |
-| nibbatti | produce |  |
-| udraya | Produce |  |
-| pasavi, pasuta | produced |  |
-| upeti | produce |  |
-| pasavati | produce |  |
-| maya | produced |  |
+| abhisaṅkhata abhisañcetayita | produced | kommt … zustande; bilden |
+| pātukaroti | produce | erzeugen |
+| samudāgata | produce | entstehen |
+| janeti | produce | hervorbringen |
+| abhisaṅkaroti | produce | bilden |
+| samudayasañjāti | produce | erwirtschaften |
+| nibbatti | produce | hervorbringen |
+| abhinibbatti | produce; light | entzünden |
+| udraya | produce | nach sich ziehen |
+| pasavi, pasuta | produced | angehäuft |
+| upeti | produce | erzeugen |
+| maya | produced | hervorgebracht |
 
 # Gewissen
 
