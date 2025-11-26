@@ -173,6 +173,16 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | sissa | acolyte | Adept (?) |
 | sāvaka | disciple | Schüler |
 
+# Streit usw.
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| vivāda | | Streit; streiten |
+| viggaha | | Zwist; sich entzweien |
+| kalaha | | Zank; zanken |
+| bhaṇḍana | | Uneinigkeit; uneins sein |
+| nānāvāda | | Meinungsverschiedenheit |
+
 # Träge usw.
 
 | PLI | EN | DE |
