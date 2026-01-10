@@ -196,6 +196,18 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | tandi | lazy | lustlos |
 | asuñña | lazy | untätig |
 
+# Tugend usw.
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| sīla | ethics, ethical | Tugend, tugendhaft |
+| dussīla | unethical | tugendlos |
+| sama | verschiedene | moralisch |
+| visama |  | unmoralisch |
+| bhaddaka | good-natured | gutmütig |
+| sabbhi (santa) | virtuous | redlich |
+| uju | virtuous | geradlinig |
+
 # Ursache und Bedingung
 
 | PLI | EN | DE |
