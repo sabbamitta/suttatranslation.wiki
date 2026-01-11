@@ -1,3 +1,11 @@
+# Ausdruck usw.
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| vohāra | expression | Redeweise |
+| byñjanaso | expression by expression | Ausdruck für Ausdruck |
+| saṇkāsanā | expression | Bezeichnung |
+
 # Brennen, leuchten usw.
 
 | PLI | EN | DE |
