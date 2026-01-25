@@ -98,6 +98,20 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | hema | snow gold | Schneegold |
 | satthuvaṇṇa | the color of the Teacher | |
 
+# Hindernis usw.
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| nīvaraṇa | hindrance | Hindernis; hindern |
+| āvaraṇa | obstacle | Hemmnis; hemmen |
+| antarāyika | obstruction | Blockade; blockieren |
+| onaddha | encased | eingekapselt |
+| onaddha | covered, | eingekapselt |
+| pariyonaddha | engulfed; shrouded | ummantelt |
+| vārita | restrained | gezügelt |
+| yutta | bridled | im Zaum gehalten |
+| dhuta | has shaken off evil | hat das Böse abgeschüttelt |
+| phuṭa | curbed | hat sich Einhalt geboten |
+
 # Klein usw.
 | PLI | EN | DE |
 | :---- | :---- | :---- |
