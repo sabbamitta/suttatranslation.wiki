@@ -105,7 +105,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | āvaraṇa | obstacle | Hemmnis; hemmen |
 | antarāyika | obstruction | Blockade; blockieren |
 | onaddha | encased | eingekapselt |
-| onaddha | covered, | eingekapselt |
+| ophuṭa | covered, | eingekapselt |
 | pariyonaddha | engulfed; shrouded | ummantelt |
 | vārita | restrained | gezügelt |
 | yutta | bridled | im Zaum gehalten |
