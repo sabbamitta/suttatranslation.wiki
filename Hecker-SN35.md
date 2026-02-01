@@ -73,13 +73,13 @@ Dies ist eine Übersicht zur Korrektur der Nummerierung in Hellmuth Heckers Übe
 | SN35.236 | -- | | Seite 195-196 (aus 195-197) --> 236-237 | |
 | SN35.237 | -- | | Seite 195-196 (aus 195-197) --> 236-237 | |
 | SN35.238 | -- | | Seite 197 (aus 195-197) --> 238 | |
-| SN35.239 | -- | | Seite 198 (aus 198-200) --> 239 | |
-| SN35.240 | -- | | Seite 199 (aus 198-200) --> 240 | |
-| SN35.241 | -- | | Seite 200 (aus 198-200) --> 241 | |
-| SN35.242 | -- | | Seite 201 (aus 201-203) --> 242 | |
-| SN35.243 | -- | | Seite 202 (aus 201-203) --< 243 | |
-| SN35.244 | -- | | Seite 203 (aus 201-203) --> 244 | |
-| SN35.245 | -- | | Seite 204 -->245 | |
-| SN35.246 | -- | | Seite 205 --> 246 | |
-| SN35.247 | -- | | Seite 206 --> 247 | |
-| SN35.248 | -- | | Seite 207-209 --> 248 | |
+| SN35.239 | -- | | Seite 198 (aus 198-200) --> 239 | :heavy_check_mark: |
+| SN35.240 | -- | | Seite 199 (aus 198-200) --> 240 | :heavy_check_mark: |
+| SN35.241 | -- | | Seite 200 (aus 198-200) --> 241 | :heavy_check_mark: |
+| SN35.242 | -- | | Seite 201 (aus 201-203) --> 242 | :heavy_check_mark: |
+| SN35.243 | -- | | Seite 202 (aus 201-203) --< 243 | :heavy_check_mark: |
+| SN35.244 | -- | | Seite 203 (aus 201-203) --> 244 | :heavy_check_mark: |
+| SN35.245 | -- | | Seite 204 -->245 | :heavy_check_mark: |
+| SN35.246 | -- | | Seite 205 --> 246 | :heavy_check_mark: |
+| SN35.247 | -- | | Seite 206 --> 247 | :heavy_check_mark: |
+| SN35.248 | -- | | Seite 207-209 --> 248 | :heavy_check_mark: |
