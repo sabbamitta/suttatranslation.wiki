@@ -1,3 +1,26 @@
+# Angenehm usw.
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| iṭṭha | likable | erwünscht |
+| kanta | desirable | willkommen |
+| manāpa | agreeable | angenehm |
+| piyarūpa | pleasant | erfreulich |
+| kāmūpasaṁhita | sensual | sinnlich |
+| rajanīya | arousing | erregend |
+| manorama | pleasing | (dem Geist) gefällig |
+| ramaṇīya, rāmaṇeyya(ka) | lovely, delightful | entzückend |
+| ramma | lovely | entzückend |
+| pāsādika | lovely | reizend |
+| cāru | lovely | lieblich |
+| vaggu | graceful | beschwingt |
+| pemanīya | lovely | lieblich |
+| madanīya | intoxicating | betörend |
+| atirucira | lovely | anziehend |
+| suvaggu | graceful | anmutig |
+| dassaneyya | good-looking | gut aussehend |
+| subha | beautiful | schön |
+
 # Ausdruck usw.
 
 | PLI | EN | DE |
