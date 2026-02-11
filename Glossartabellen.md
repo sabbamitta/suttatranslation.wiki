@@ -294,6 +294,8 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | dabba | | tüchtig |
 | sakka, sakkoti | | sorgfältig; fähig |
 | viññussa | sensible | vernünftig |
+| dhīra | attentive | bedächtig |
+| mati | thoughtful | bedacht, bedachtsam | 
 
 
 # Wetter
