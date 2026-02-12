@@ -252,6 +252,8 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | bhaddaka | good-natured | gutmütig |
 | sabbhi (santa) | virtuous | redlich |
 | uju | virtuous | geradlinig |
+| santa | good | gut |
+| asanta | bad | schlecht |
 
 # Ursache und Bedingung
 
