@@ -1,3 +1,5 @@
+Von SN35.1 bis einschließlich SN35.136 habe ich keine Änderungen vorgenommen.
+
 | SC-Nummer | Hecker-Nummer |
 | :---- | :---- |
 | SN35.1 | SN35.1-6 |
