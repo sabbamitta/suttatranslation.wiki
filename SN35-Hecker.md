@@ -1,6 +1,6 @@
 Dies ist eine Übersicht zur Korrektur der Nummerierung in Hellmuth Heckers Übersetzung dieses Samyutta.
 
-| Suttaplex-Nr. | Hecker-Nr. | Entspricht Inhalt | Vorgehen | Erledigt |
+| Suttaplex-N\r. | Hecker-N\r. | Entspricht Inhalt | Vorgehen | Erledigt |
 | :---- | :---- | :---- | :---- | :---- |
 | SN35.1 … SN35.138 | 1 … SN35.138 | 1 … SN35.138 | keine Änderung nötig | :heavy_check_mark: |
 | SN35.139 | 139-144 | 139 … 145 | Seite 139-144 --> 139-145 | :heavy_check_mark: |
