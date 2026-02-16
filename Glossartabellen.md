@@ -81,6 +81,17 @@
 | upeti | produce | erzeugen |
 | maya | produced | hervorgebracht |
 
+# Geiz usw.
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| maccharī | stingy; stinginess | geizig; Geiz |
+| sukadariyatā | avarice | Habgier |
+| pariyuṭṭhāna | avarice | engstirnig |
+| veviccha | avarice | Raffsucht |
+| kadariya | miser; miserly | kleinlich |
+| adānasīla | miser | Knauser |
+
 # Gewissen
 
 | PLI | EN | DE |
