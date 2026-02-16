@@ -89,7 +89,7 @@
 | sukadariyatā | avarice | Habgier |
 | pariyuṭṭhāna | avarice | engstirnig |
 | veviccha | avarice | Raffsucht |
-| kadariya | miser; miserly | kleinlich |
+| kadariya | miser; miserly | kleinlich; Knauser |
 | adānasīla | miser | Knauser |
 
 # Gewissen
