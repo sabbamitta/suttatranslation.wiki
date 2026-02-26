@@ -42,16 +42,6 @@
 | | | |
 | | | |
 | | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
 
 # Dieses Leben
 
@@ -80,6 +70,13 @@
 | pasavi, pasuta | produced | angehäuft |
 | upeti | produce | erzeugen |
 | maya | produced | hervorgebracht |
+
+# Gegenwart
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| santike | in the presence; near, close | in Gegenwart; nah |
+| sammukhā | in the presence; face to face | unter den Augen; Auge in Auge |
 
 # Geiz usw.
 
