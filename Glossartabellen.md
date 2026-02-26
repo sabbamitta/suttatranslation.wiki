@@ -75,7 +75,7 @@
 
 | PLI | EN | DE |
 | :---- | :---- | :---- |
-| santike | in the presence; near, close | in Gegenwart; nah |
+| santike | in the presence; near, close | in Gegenwart; nah; vorführen |
 | sammukhā | in the presence; face to face | unter den Augen; Auge in Auge |
 
 # Geiz usw.
