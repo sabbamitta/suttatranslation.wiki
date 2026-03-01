@@ -303,9 +303,10 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | aneḷamūga | | gescheit |
 | dabba | | tüchtig |
 | sakka, sakkoti | | sorgfältig; fähig |
-| viññussa | sensible | vernünftig |
+| viññū | sensible | vernünftig |
 | dhīra | attentive | bedächtig |
 | mati | thoughtful | bedacht, bedachtsam | 
+| vijānatā | smart | clever; der versteht; der kennt; der erkennt |
 
 
 # Wetter
