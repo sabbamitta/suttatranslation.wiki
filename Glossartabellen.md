@@ -295,7 +295,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | PLI | EN | DE |
 | :---- | :---- | :---- |
 | medha | | verständig |
-| sumedha | | verständig |
+| sumedha | clever| verständig |
 | pandita | | klug |
 | vicakh… | | klar sehend |
 | nipuna | | subtil; scharfsinnig |
@@ -307,6 +307,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | dhīra | attentive | bedächtig |
 | mati | thoughtful | bedacht, bedachtsam | 
 | vijānatā | smart | clever; der versteht; der kennt; der erkennt |
+| mutīmant | intelligent; intelligence | verständig; Verstand |
 
 
 # Wetter
