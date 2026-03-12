@@ -164,6 +164,17 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | dhār…, dhāt… | | behalten, im Gedächtnis haben |
 | pariy… | | einprägen |
 
+# Merkmale usw.
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| nimitta | sign | Merkmal |
+| lakkhaṇa | characteristic | Kennzeichen |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
 # Negativität und Ablehnung
 
 | PLI | EN | DE |
