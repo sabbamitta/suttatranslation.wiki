@@ -78,7 +78,7 @@
 | santike | in the presence; near, close | in Gegenwart; nah; in der Nähe; unter |
 | sammukhā | in the presence; face to face | unter den Augen; Auge in Auge |
 
-# Geiz usw.
+# Geiz usw. / Großzügigkeit
 
 | PLI | EN | DE |
 | :---- | :---- | :---- |
@@ -88,6 +88,7 @@
 | veviccha | avarice | Raffsucht |
 | kadariya | miser; miserly | kleinlich; Knauser |
 | adānasīla | miser | Knauser |
+| vadaññū | bountiful | freigiebig |
 
 # Gewissen
 
