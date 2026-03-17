@@ -78,7 +78,7 @@
 | santike | in the presence; near, close | in Gegenwart; nah; in der Nähe; unter |
 | sammukhā | in the presence; face to face | unter den Augen; Auge in Auge |
 
-# Geiz usw. / Großzügigkeit
+# Geiz und Großzügigkeit
 
 | PLI | EN | DE |
 | :---- | :---- | :---- |
