@@ -340,3 +340,12 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | gaḷagaḷāyati | pouring | prasseln |
 | valāhaka | | Wolkengötter |
 
+# Zorn
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| kodha | anger | Zorn |
+| kopa | anger | Zorn |
+| dosa | hate | Hass |
+| āghāta | resentment | Groll |
+
