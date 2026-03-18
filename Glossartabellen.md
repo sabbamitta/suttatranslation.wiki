@@ -349,3 +349,13 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | dosa | hate | Hass |
 | āghāta | resentment | Groll |
 
+# Zweifel
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| kaṅkhā | doubt | Zweifel |
+| kaṅkhādhamma | uncertainty | Zweifelszustand |
+| vicikicchā | doubt | Zweifel |
+| nibbicikicchā | free of doubt | Freiheit von Zweifel |
+| vimati | uncertainty | Unsicherheit |
+
