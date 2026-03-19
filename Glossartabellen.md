@@ -71,6 +71,27 @@
 | upeti | produce | erzeugen |
 | maya | produced | hervorgebracht |
 
+# Fleckenlos
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| vimala | immaculate | unbefleckt |
+| nimmala | stainless | fleckenlos |
+| viraja | stainless; flawless | unbefleckt |
+| vītamala | immaculate | makellos |
+| vigatamala | immaculate | fleckenlos |
+| visujjhati | purified | geläutert |
+| visuddha | purified | geläutert |
+| suddha | pure | rein |
+| suci | clean | rein |
+| parisuddha | purified | geläutert |
+| pariyodāta | bright | hell |
+| anaṅgaṇa | flawless | makellos |
+| vigatūpakkilesa | rid of corruptions | fleckenlos |
+| abyāseka | unsullied | fleckenlos |
+| āsavānaṁ khayā / anāsava | undefiled | fleckenlos |
+| apagatakāḷaka | rid of stains | fleckenlos |
+
 # Gegenwart
 
 | PLI | EN | DE |
