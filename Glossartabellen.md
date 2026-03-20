@@ -91,6 +91,7 @@
 | abyāseka | unsullied | fleckenlos |
 | āsavānaṁ khayā / anāsava | undefiled | fleckenlos |
 | apagatakāḷaka | rid of stains | fleckenlos |
+| paṇḍara | white | weiß |
 
 # Gegenwart
 
