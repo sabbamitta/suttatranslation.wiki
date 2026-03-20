@@ -344,6 +344,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | mutīmant | intelligent; intelligence | verständig; Verstand |
 | vedagū | knowledge master | Wissensmeister |
 | vedantagū | complete knowledge master | Meister des vollständigen Wissens |
+| vidvant | wise | erkennen(d) |
 
 
 # Wetter
