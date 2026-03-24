@@ -196,6 +196,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | purisapuggala | individual (person) | Individuum |
 | jantu | personage; child | Geborener; Kind |
 | nara | person | Mensch |
+| manuja | man; mankind | Mann; Menschheit |
 
 # Merkmale usw.
 
