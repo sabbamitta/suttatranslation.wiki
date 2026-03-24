@@ -194,7 +194,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | purisa | person | Mensch |
 | puggala | individual | Person |
 | purisapuggala | individual (person) | Individuum |
-| jantu | personage | Geborener |
+| jantu | personage; child | Geborener; Kind |
 | nara | person | Mensch |
 
 # Merkmale usw.
