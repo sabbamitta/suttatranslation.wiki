@@ -187,6 +187,15 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | dhār…, dhāt… | | behalten, im Gedächtnis haben |
 | pariy… | | einprägen |
 
+# Menschen
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| purisa | person | Mensch |
+| puggala | individual | Person |
+| purisapuggala | individual (person) | Individuum |
+| jantu | personage | Mensch (in Ermangelung besserer Alternativen) |
+
 # Merkmale usw.
 
 | PLI | EN | DE |
