@@ -108,7 +108,7 @@
 | sukadariyatā | avarice | Habgier |
 | pariyuṭṭhāna | avarice | engstirnig |
 | veviccha | avarice | Raffsucht |
-| kadariya | miser; miserly | kleinlich; Knauser |
+| kadariya | miser; miserly | Knauser; knauserig; kleinlich |
 | adānasīla | miser | Knauser |
 | vadaññū | bountiful | freigiebig |
 
