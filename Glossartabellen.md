@@ -56,7 +56,6 @@
 | PLI | EN | DE |
 | :---- | :---- | :---- |
 | manda | dull; dullard; stupid; idiot | einfältig; Einfaltspinsel |
-| mandiya | stupidity | Einfältigkeit |
 | mandatta | stupidity | Einfalt |
 | momūha | stupid | dumm |
 | momūhatta | folly | Dummheit |
