@@ -51,6 +51,17 @@
 | diṭṭhadhamma | in this life | in diesem Leben |
 | diṭṭheva dhamme | in this very life | in eben diesem Leben |
 
+# Dumm
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| manda | dull; dullard; stupid; idiot | stumpf; Narr; Einfaltspinsel |
+| mandiya | stupidity | Stumpfheit |
+| mandatta | stupidity | Dummheit |
+| momūha | stupid | dumm |
+| momūhatta | folly | Torheit |
+| bāla | foolish | Tor; töricht |
+
 # Erzeugen usw.
 | PLI | EN | DE |
 | :---- | :---- | :---- |
