@@ -56,11 +56,11 @@
 | PLI | EN | DE |
 | :---- | :---- | :---- |
 | manda | dull; dullard; stupid; idiot | einfältig; Einfaltspinsel |
-| mandiya | stupidity | Stumpfheit |
-| mandatta | stupidity | Dummheit |
+| mandiya | stupidity | Einfältigkeit |
+| mandatta | stupidity | Einfalt |
 | momūha | stupid | dumm |
-| momūhatta | folly | Torheit |
-| bāla | foolish | Tor; töricht |
+| momūhatta | folly | Dummheit |
+| bāla | foolish | töricht; Tor |
 
 # Erzeugen usw.
 | PLI | EN | DE |
