@@ -55,7 +55,7 @@
 
 | PLI | EN | DE |
 | :---- | :---- | :---- |
-| manda | dull; dullard; stupid; idiot | stumpf; Narr; Einfaltspinsel |
+| manda | dull; dullard; stupid; idiot | einfältig; Einfaltspinsel |
 | mandiya | stupidity | Stumpfheit |
 | mandatta | stupidity | Dummheit |
 | momūha | stupid | dumm |
