@@ -329,7 +329,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | nidāna | | Quelle, Kausalprinzip |
 | paṭicca | | abhängig, in Abhängigkeit von, Ausgangspunkt, weshalb / deshalb |
 | ṭhāna(so) | ground; cause; indirekter Bezug auf Ursache | wenn … dann; indirekter Bezug auf Ursache; Grundlage; Ursache |
-| sambhava | | Herkunft, Zustandekommen |
+| sambhava | | Herkunft, Zustandekommen, Grund |
 | pabhava | | Herkunft, Ursprung |
 | aggañña | | Beginn, uranfänglich |
 | uppāda | | Erscheinen, Entstehen |
