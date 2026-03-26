@@ -367,6 +367,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | vedagū | knowledge master | Wissensmeister |
 | vedantagū | complete knowledge master | Meister des vollständigen Wissens |
 | vidvant | wise | erkennen(d) |
+| vidū | knower; expert | Kenner |
 
 
 # Wetter
