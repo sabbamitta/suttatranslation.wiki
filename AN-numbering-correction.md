@@ -1,6 +1,6 @@
 Dies ist eine Übersicht zur Korrektur der Nummerierung in Nyanatilokas Übersetzung des AN.
 
-AN1.1-10 problemlos
+AN1.1-10 problemlos  
 AN1.11-20 problemlos
 
 ## AN1.21-30 
