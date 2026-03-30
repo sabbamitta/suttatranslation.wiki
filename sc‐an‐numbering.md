@@ -22,3 +22,7 @@ D. h. Nyanatiloka hat 25/27 und 26/28 zusammengefasst.
 What we should do is: repeat what currently is 1.25 for 1.27, and what currently is 1.26 for 1.28, and then continue with what currently is 1.27 as 1.29 and with 1.28 as 1.30.
 
 We should not change Nya's translations, but just copy the combined files to all locations where they apply. That's how I did it with SN35.
+
+## AN1.31-40
+
+Both paragraphs should be repeated 5 times, the first paragraph for the uneven numbers 31, 33, 35, 37, 39, and the second paragraph for the even numbers 32, 34, 36, 38, 40.
