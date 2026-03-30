@@ -2,4 +2,4 @@ Dies ist eine Übersicht zur Korrektur der Nummerierung in Nyanatilokas Überset
 
 | Suttaplex-Nr. | Nyn-Nr. | Entspricht Inhalt | Vorgehen | Erledigt |
 | :---- | :---- | :---- | :---- | :---- |
-| 
+|  |  |  |  |  |
