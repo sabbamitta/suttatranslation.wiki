@@ -81,6 +81,14 @@
 | upeti | produce | erzeugen |
 | maya | produced | hervorgebracht |
 
+# Feind
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| paṭisenikattar | adversary | Widersacher |
+| amitta; paccāmitta | enemy; opponent | Feind |
+| paccatthika | foe | Gegner |
+
 # Fleckenlos
 
 | PLI | EN | DE |
