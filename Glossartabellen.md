@@ -85,9 +85,9 @@
 
 | PLI | EN | DE |
 | :---- | :---- | :---- |
-| paṭisenikattar | adversary | Widersacher |
 | amitta; paccāmitta | enemy; opponent | Feind |
 | paccatthika | foe | Gegner |
+| paṭisenikattar | adversary | Widersacher |
 
 # Fleckenlos
 
