@@ -299,6 +299,9 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | kalaha | | Zank; zanken |
 | bhaṇḍana | | Uneinigkeit; uneins sein |
 | nānāvāda | | Meinungsverschiedenheit |
+| medhaga | conflict | Spannung |
+| raṇa | strife | Unfrieden |
+| ghaṭṭayanta | causing conflict | Zusammenstöße provozieren |
 
 # Träge usw.
 
