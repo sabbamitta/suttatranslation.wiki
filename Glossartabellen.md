@@ -216,6 +216,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | jantu | personage; child | Geborener; Kind |
 | nara | person | Mensch |
 | manuja | man; mankind | Mann; Menschheit |
+| pajā | people | Menschen; Menschheit |
 
 # Merkmale usw.
 
