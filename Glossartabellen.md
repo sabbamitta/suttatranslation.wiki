@@ -338,7 +338,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | hetu | | Grund |
 | samudaya | | Ursprung (entspringen, hervorbringen, erzeugt werden) |
 | paccaya | | Anlass, Bedingung |
-| nidāna | | Quelle, Kausalprinzip |
+| nidāna | | Quelle, Kausalprinzip; stammen |
 | paṭicca | | abhängig, in Abhängigkeit von, Ausgangspunkt, weshalb / deshalb |
 | ṭhāna(so) | ground; cause; indirekter Bezug auf Ursache | wenn … dann; indirekter Bezug auf Ursache; Grundlage; Ursache |
 | sambhava | | Herkunft, Zustandekommen, Grund |
