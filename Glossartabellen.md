@@ -381,6 +381,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | vidvant | wise | erkennen(d) |
 | vidū | knower; expert | Kenner |
 | kovida | expert | Kenner |
+| kevalī | consummate | vollkommen |
 
 
 # Wetter
