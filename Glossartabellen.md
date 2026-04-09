@@ -382,6 +382,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | vidū | knower; expert | Kenner |
 | kovida | expert | Kenner |
 | kevalī | consummate | vollkommen |
+| nipaka | alert | wach; aufgeweckt |
 
 
 # Wetter
