@@ -364,6 +364,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | :---- | :---- | :---- |
 | medha | | verständig |
 | sumedha | clever| verständig |
+| bhūrimedhasa | of vast intelligence | mit ausgedehntem Verstand |
 | pandita | | klug |
 | vicakh… | | klar sehend |
 | nipuna | | subtil; scharfsinnig |
