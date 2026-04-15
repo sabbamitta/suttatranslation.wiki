@@ -288,7 +288,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | māṇavaka | young student | junger Vedenstudent |
 | antevāsī | (resident) pupil | (Internats-) Zögling |
 | saddhivihārika | protégé | Schützling |
-| sissa | acolyte | Adept (?) |
+| sissa | acolyte | Adept |
 | sāvaka | disciple | Schüler |
 
 # Streit usw.
