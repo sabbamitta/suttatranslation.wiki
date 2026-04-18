@@ -384,6 +384,8 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | kovida | expert | Kenner |
 | kevalī | consummate | vollkommen |
 | nipaka | alert | wach; aufgeweckt |
+| ñū |  |  |
+| kusala | expert | der bewandert ist |
 
 
 # Wetter
