@@ -216,8 +216,10 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | jana; häufig Pl. janā | people; folk; population; generations | Menschen; Leute; Bevölkerung; Generationen |
 | jantu | personage; child | Geborener; Kind |
 | nara | person | Mensch |
+| nārī | lady | Frau |
 | manuja | man; mankind | Mann; Menschheit |
 | pajā | people | Menschen; Menschheit |
+| mātugāma | lady | Dame |
 
 # Merkmale usw.
 
