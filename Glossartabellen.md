@@ -266,6 +266,19 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | kosārakkha | keeper of the treasury | Vermögensverwalter |
 | gemakamāmatta | finance minister | Schatzmeister |
 
+# Richtig und falsch
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| bhūta |  | zutreffend |
+| abhūta |  | unzutreffend |
+| taccha |  | richtig |
+| ataccha |  | unrichtig |
+| asata |  | irrig |
+| tuccha | empty | leer |
+| musa |  | unwahr |
+| tatha |  | wirklich |
+| avitatha |  | unwirklich |
+
 # Schlangen
 
 | PLI | EN | DE |
