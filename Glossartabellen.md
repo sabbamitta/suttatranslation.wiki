@@ -232,6 +232,21 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 |  |  |  |
 |  |  |  |
 
+# Mühe usw.
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| ātappa | keenness | Eifer |
+| anuyoga | commitment | Hingabe |
+| sātacca | persistence | Ausdauer |
+| padhāna | striving; effort | Mühe; Bemühen; Streben |
+| cattāro sammappadhānā | four right efforts | vier Arten rechten Bemühens |
+| vāyāma | effort | Einsatz |
+| sammāvāyāma | right effort | rechter Einsatz |
+| upakkama | exertion | Anstrengung |
+| pattheti | aspires | strebt |
+|
+
 # Negativität und Ablehnung
 
 | PLI | EN | DE |
