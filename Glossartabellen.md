@@ -241,11 +241,15 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | sātacca | persistence | Ausdauer |
 | padhāna | striving; effort | Mühe; Bemühen; Streben |
 | cattāro sammappadhānā | four right efforts | vier Arten rechten Bemühens |
+| padahati | strives | bemüht sich |
 | vāyāma | effort | Einsatz |
 | sammāvāyāma | right effort | rechter Einsatz |
+| vāyamati | tries | setzt sich ein |
+| vīriyaṁ ārabhati | makes an effort; rouses up energy | rüttelt seine Energie auf |
 | upakkama | exertion | Anstrengung |
 | pattheti | aspires | strebt |
-|
+| appamāda | heedfulness | Beflissenheit |
+| Gegenteil: pamāda | heedlessness | Nachlässigkeit |
 
 # Negativität und Ablehnung
 
