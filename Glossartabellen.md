@@ -246,8 +246,8 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | sammāvāyāma | right effort | rechter Einsatz |
 | vāyamati | tries | setzt sich ein |
 | vīriyaṁ ārabhati | makes an effort; rouses up energy | rüttelt seine Energie auf |
-| upakkama | exertion | Anstrengung |
 | pattheti | aspires | strebt |
+| upakkama | exertion | Anstrengung |
 | appamāda | heedfulness | Beflissenheit |
 | Gegenteil: pamāda | heedlessness | Nachlässigkeit |
 
