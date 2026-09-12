@@ -249,7 +249,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | pattheti | aspires | strebt |
 | upakkama | exertion | Anstrengung |
 | appamāda | heedfulness | Beflissenheit |
-| Gegenteil: pamāda | heedlessness | Nachlässigkeit |
+| (Gegenteil: pamāda) | (heedlessness) | (Nachlässigkeit) |
 
 # Negativität und Ablehnung
 
