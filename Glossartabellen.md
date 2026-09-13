@@ -251,6 +251,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | appamāda | heedfulness | Beflissenheit |
 | (Gegenteil: pamāda) | (heedlessness) | (Nachlässigkeit) |
 | tapas | fervor; fervent mortification | Inbrunst; inbrünstige Bußübung |
+| usmā | ardor | Glut |
 
 # Negativität und Ablehnung
 
