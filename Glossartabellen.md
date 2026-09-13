@@ -247,12 +247,11 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | vāyamati | tries | setzt sich ein |
 | vīriyaṁ ārabhati | makes an effort; rouses up energy | rüttelt seine Energie auf |
 | pattheti | aspires | strebt |
-| upakkama | exertion | Anstrengung |
+| upakkama | exertion | Anstrengung; Mühe |
 | appamāda | heedfulness | Beflissenheit |
 | (Gegenteil: pamāda) | (heedlessness) | (Nachlässigkeit) |
 | tapas | fervor; fervent mortification | Inbrunst; inbrünstige Bußübung |
 | usmā | ardor | Glut |
-| upakkama | exertion | Mühe |
 
 # Negativität und Ablehnung
 
