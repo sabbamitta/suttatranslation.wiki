@@ -250,6 +250,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | upakkama | exertion | Anstrengung |
 | appamāda | heedfulness | Beflissenheit |
 | (Gegenteil: pamāda) | (heedlessness) | (Nachlässigkeit) |
+| tapas | fervor; fervent mortification | Inbrunst; inbrünstige Bußübung |
 
 # Negativität und Ablehnung
 
