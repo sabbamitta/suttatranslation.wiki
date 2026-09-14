@@ -372,7 +372,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 
 | PLI | EN | DE |
 | :---- | :---- | :---- |
-| hetu | | Grund |
+| hetu | | Grund; Ursache |
 | samudaya | | Ursprung (entspringen, hervorbringen, erzeugt werden) |
 | paccaya | | Anlass, Bedingung |
 | nidāna | | Quelle, Kausalprinzip; stammen |
