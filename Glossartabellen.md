@@ -198,6 +198,14 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | thoka | little bit | klein wenig |
 | khuddānukhuddaka | lesser and minor | kleinere und unwichtige (Schulungsregeln) |
 
+# Leer
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| ritta(ka) | vacant | inhaltslos |
+| tuccha(ka) | hollow | hohl |
+| suñña(ka) | empty | leer |
+
 # Lernen
 
 | PLI | EN | DE |
