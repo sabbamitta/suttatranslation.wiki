@@ -307,7 +307,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | musa |  | unwahr |
 | tatha |  | wirklich |
 | avitatha |  | unwirklich |
-| yathābhūta | truly | wahrheitsgemäß |
+| yathābhūta | truly; honestly | wahrheitsgemäß; aufrichtig |
 
 # Schlangen
 
