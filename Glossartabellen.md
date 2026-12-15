@@ -333,7 +333,7 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | itikirā | report | Zeugnis |
 | itihāsa | testament | Testament |
 | itihītiha | testament | Testament |
-| itihītihaparamparā | lineage of testament | Übertragungslinie des Testaments |
+| itihītihaparamparā | lineage of testament | Übertragungslinie der Testamente |
 | sanighaṇḍukeṭubha | vocabularies and ritual performance | Wörterverzeichnisse und Liturgie des Rituals |
 | sākkharappabheda | phonology and word classification | Lautlehre und Einteilung der Wortarten |
 | padaka | word-by-word | Wort für Wort |
