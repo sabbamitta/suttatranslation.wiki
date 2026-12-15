@@ -326,6 +326,28 @@ Siehe auch: [https://discourse.suttacentral.net/t/varieties-of-gold-in-the-pali-
 | āsī | snake | Schlange |
 | āsīvisa | viper | Giftschlange |
 
+# Schriften und Bewertung von Lehren
+
+| PLI | EN | DE |
+| :---- | :---- | :---- |
+| itikirā | report | Zeugnis |
+| itihāsa | testament | Testament |
+| itihītiha | testament | Testament |
+| itihītihaparamparā | lineage of testament | Übertragungslinie des Testaments |
+| sanighaṇḍukeṭubha | vocabularies and ritual performance | Wörterverzeichnisse und Liturgie des Rituals |
+| sākkharappabheda | phonology and word classification | Lautlehre und Einteilung der Wortarten |
+| padaka | word-by-word | Wort für Wort |
+| veyyākaraṇa | grammar | Grammatik |
+| lokāyatamahāpurisalakkhaṇa | cosmology and marks of a great man | Kosmologie und Kennzeichen eines großen Mannes |
+| anussava | oral transmission | mündliche Überlieferung |
+| parampara | lineage | Übertragungslinie |
+| piṭakasampadāna | handed down repository | überlieferte Sammlung |
+| takka | logic | Logik |
+| naya | reasoning | Rückschlüsse |
+| ākāraparivitakk | grounded train of thought | begründeter Gedankengang |
+| diṭṭhinijjhānakkhanti | acceptance of a view after deliberation | Annahme einer Ansicht nach Überlegung |
+| bhabbarūpatā | decency of appearance | Schicklichkeit der Erscheinung |
+
 # Schüler
 
 | PLI | EN | DE |
